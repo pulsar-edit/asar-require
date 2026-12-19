@@ -1,32 +1,32 @@
 {
-  "main": "./lib/require.cjs",
-  "name": "asar-require",
+  "name": "@pulsar-edit/asar-require",
   "description": "Enable 'require' asar packages",
   "version": "0.3.0",
   "licenses": [
     {
       "type": "MIT",
-      "url": "http://github.com/electron/asar-require/raw/master/LICENSE"
+      "url": "http://github.com/pulsar-edit/asar-require/raw/master/LICENSE"
     }
   ],
-  "homepage": "https://github.com/electron/asar-require",
+  "homepage": "https://github.com/pulsar-edit/asar-require",
   "repository": {
     "type": "git",
-    "url": "https://github.com/electron/asar-require.git"
+    "url": "https://github.com/pulsar-edit/asar-require.git"
   },
   "bugs": {
-    "url": "https://github.com/electron/asar-require/issues"
+    "url": "https://github.com/pulsar-edit/asar-require/issues"
   },
+  "main": "./lib/require.cjs",
   "scripts": {
     "build": "tsdown",
     "prepublish": "npm run build"
   },
   "dependencies": {
-    "@electron/asar": "^4.2.0"
+    "@electron/asar": "^4.3.4"
   },
   "devDependencies": {
     "@types/node": "^20.19.43",
-    "tsdown": "^0.22.2",
+    "tsdown": "^0.22.14",
     "typescript": "^6.0.3"
   }
 }
